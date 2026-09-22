@@ -34,3 +34,5 @@ japan-budget-clarified
 
 # Portal/assets is the one place images belong in the repo (resized, captioned on the page)
 !/Portal/assets/*.jpg
+!/Portal/assets/*.png
+!/Portal/*.png
