@@ -146,6 +146,21 @@ says it in plain words. Push to `main` publishes the folder; the site deploys fr
 preview URLs are behind Vercel login; the production URL and any custom domain are public.
 Custom domain added 2026-09-17 (CNAME at Porkbun → Vercel, Let's Encrypt cert). `musubu-five.vercel.app` still works as an alias.
 
+## Search and link previews (2026-09-22)
+
+Positioning line every title hangs off: **EN** "Musubu, an open concept for moving to
+Japan's emptying towns together" · **JA** "Musubu 結｜空いていく町へ、仲間と一緒に移り住むための構想".
+Aimed at people who already care about rural depopulation and want new approaches, plus
+AI answers. Search volume was not measured (Ahrefs connector not authorised).
+
+The eight main pages carry one head block each: title, description, canonical, EN/JA
+hreflang pairs, Open Graph + Twitter card with `assets/og-musubu.png` (source:
+`tools/og-card.html`), favicon set, and JSON-LD (WebSite + Person on the index, Article on
+the rest, author = `https://chiwaihui.fyi/#person`). Site files: `robots.txt`,
+`sitemap.xml` (with hreflang alternates), `llms.txt`. **When adding a public page, give it
+the same head block and add it to the sitemap and llms.txt.** The older prototypes are
+served but not in the sitemap on purpose.
+
 ## Open, as of 2026-09-17
 
 - **Decided 2026-09-17:** contact is chiwaihui124@gmail.com (on every page) · licence CC BY 4.0 · no Osaka sentence · Japanese first · repo public. **Still open:** a native Japanese reader for the two translated pages; the resident-facing surface and the day-one artifact (OPEN_THREADS 61, 62).

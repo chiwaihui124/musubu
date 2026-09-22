@@ -1,0 +1,26 @@
+# Musubu 結
+
+> An open concept for moving to Japan's emptying rural towns together instead of alone. A town says what it is short of, people commit conditionally, the count is public, and nobody moves unless enough others do. If a phase fills, everyone arrives in the same season and the next phase opens. Nothing is built: no town has agreed to anything, there is no company, and no one has been surveyed yet. Created by Chi Wai Hui (Wai), 2025 to 2026. Licensed CC BY 4.0.
+
+Musubu treats rural depopulation in Japan as a problem of legibility: a town you have never lived in cannot be weighed against Tokyo, and nobody can see how many others would also go. Coordination adds specification (who is coming, what the work pays, when, what happens if it does not fill) rather than persuasion. Figures on these pages are labelled illustrative unless sourced; the claims register tiers every number by what it rests on.
+
+## Read first
+
+- [Musubu in eight pieces](https://musubu.chiwaihui.fyi/musubu-map.html): the whole concept, each piece leading with its strongest point and linking deeper. Japanese: [八つの部品で](https://musubu.chiwaihui.fyi/musubu-map-ja.html)
+- [The concept in five minutes](https://musubu.chiwaihui.fyi/musubu-concept.html): written in the first person by the author. Japanese: [構想の全部を1ページで](https://musubu.chiwaihui.fyi/musubu-concept-ja.html)
+- [Musubu, five years in](https://musubu.chiwaihui.fyi/musubu-coordination-layer.html): an illustrative screen of the running system, and the loop underneath it
+
+## Source documents
+
+- [Start here](https://github.com/chiwaihui124/musubu/blob/main/Musubu%20Project/00_START_HERE.md): what exists and what does not
+- [Claims register](https://github.com/chiwaihui124/musubu/blob/main/Musubu%20Project/CLAIMS_REGISTER.md): every load-bearing figure, tiered by evidence
+- [Precedent research](https://github.com/chiwaihui124/musubu/blob/main/Musubu%20Project/05_Government_and_Policy/musubu_precedent_research.md): 地域おこし協力隊, 移住支援金, disaster group relocation, ふれあい切符, broad listening
+- [Coordination theory](https://github.com/chiwaihui124/musubu/blob/main/Musubu%20Project/01_Foundation/musubu_coordination_theory.md): the mechanism through threshold models, assurance contracts, complex contagion and common knowledge
+- [The living system](https://github.com/chiwaihui124/musubu/blob/main/Musubu%20Project/02_Platform/musubu_living_system.md): phases, unlocks, and what a town page carries
+- [Open questions](https://github.com/chiwaihui124/musubu/blob/main/Musubu%20Project/OPEN_THREADS.md): 68 unresolved questions, tagged by what would close them
+
+## Optional
+
+- [Atlas of every document](https://musubu.chiwaihui.fyi/musubu-atlas.html)
+- [Repository](https://github.com/chiwaihui124/musubu)
+- Contact: chiwaihui124@gmail.com

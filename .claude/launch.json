@@ -12,6 +12,18 @@
         "/Users/chiwaihui/projects/Musubu/Portal"
       ],
       "port": 8787
+    },
+    {
+      "name": "wai-profile-dist",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8790",
+        "--directory",
+        "/Users/chiwaihui/projects/wai-profile/dist"
+      ],
+      "port": 8790
     }
   ]
 }
